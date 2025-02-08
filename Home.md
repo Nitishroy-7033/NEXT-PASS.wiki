@@ -51,7 +51,25 @@ Password Manager Project
     * Password Usage Analytics.
 
 
-
+# Commit Pattern 
+* 🚀 : Improved Performance
+* ✨ : Added New Feature
+* 🐛 : Fixed a Bug
+* 🛠️ : Code Refactoring
+* 🎨 : Updated UI/UX
+* 📝 : Updated Documentation
+* ✅ : Added/Updated Tests
+* 🔧 : Updated Configuration
+* 🔥 : Removed Unused Code
+* 🚚 : Moved/Renamed Files
+* 🗃️ : Database Changes
+* ♻️ : Code Cleanup
+* 🛑 : Critical Hotfix
+* 🔖 : Released New Version
+* 🚀 : Deployment Changes
+* 🏗️ : Updated Build Process
+* 📦 : Updated Dependencies
+* 🔥 : Breaking Change
 
 
 👥 TEAMS
